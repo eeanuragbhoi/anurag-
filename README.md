@@ -1,2 +1,3 @@
 # anurag-
-anurag kumar bhoi im electrical engineering
+anurag kumar bhoi electrical engineering student
+
